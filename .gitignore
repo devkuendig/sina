@@ -1,0 +1,6 @@
+tools/node_modules/
+tools/.browsers/
+preview/
+.idea/
+resources
+resources/
